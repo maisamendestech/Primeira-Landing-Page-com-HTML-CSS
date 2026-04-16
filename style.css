@@ -1,0 +1,192 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'segoi UI', 'Segoe UI', Tahoma, Geneva, Verdana, Montserrat, sans-serif sans-serif;
+background-color: #0d0d0d;
+color: #ffffff; 
+}
+.banner {
+background-color: #111111;
+text-align: center;
+padding: 60px 20px;
+
+
+border-bottom: 1px solid #1e3a5f;
+
+}
+
+
+.banner-content {
+max-width: 600px;
+margin: 0 auto;
+}
+
+.logo img {
+width: 130px;
+margin-bottom: 30px;
+}
+
+.banner h1 {
+font-size: 1.9rem;
+color: #33a8db;
+text-transform: uppercase;
+margin-bottom: 15px;
+letter-spacing: 2px;
+background: linear-gradient(90deg, #00c6ff, #0072ff);
+background-clip: text;
+-webkit-text-fill-color: transparent;
+
+}
+
+.banner p {
+font-size: 0.95rem;
+color: #cccccc;
+line-height: 1.6;
+margin-bottom: 30px;
+}
+
+.banner button {
+padding: 12px 30px;
+font-size: 0.85rem;
+font-weight: bold;
+text-transform: uppercase;
+letter-spacing: 1.5;
+color: #33a8db;
+background-color: transparent;
+border: 2px solid #33a8db;
+cursor: pointer;
+
+transition: background-color 0.3s, color 0.3s;
+}
+
+.banner button:hover {
+background-color: #00a6f3;
+color: #ffffff;
+}
+
+#course-content {
+background-color: #111111;
+text-align: center;
+padding: 60px 20px;
+border-bottom: 1px solid #1e3a5f;
+}
+
+#course-content h2 {
+font-size: 1.4rem;
+color: #33a8db;
+text-transform: uppercase;
+letter-spacing: 2px;
+margin-bottom: 15px;
+}
+
+#course-content p {
+font-size: 0.9rem;
+color: #aaaaaa;
+max-width: 580px;
+line-height: 1.7;
+margin: 0 auto 40px auto;
+}
+.modules-list {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 15px;
+}
+
+.module {
+width: 100%;
+max-width: 420px;
+padding: 14px 20px;
+border: 1px solid #33a8db;
+border-radius: 30px;
+font-size: 0.9rem;
+color: #cccccc;
+text-align: center;
+}
+
+.module span {
+font-weight: bold;
+color: #33a8db;
+margin-right: 6px;
+}
+#transform-world {
+background-color: #0a0a0a;
+background: url('assets/fotosdio/woman-code.png') center center/cover;
+background-attachment: fixed;
+padding: 80px 40px;
+display: flex;
+align-items: center;
+}
+
+#transform-world > p {
+width: 200px;
+margin-left: 100px;
+font-size: 1.5rem;
+line-height: 1.5;
+font-weight: 900;
+color: #ffffff;
+text-shadow: 1px 1px #33a8db;
+}
+
+#professional-challenges {
+background-color: #111111;
+padding: 60px 20px;
+text-align: center;
+border-top: 1px solid #1e3a5f;
+border-bottom: 1px solid #1e3a5f;
+}
+
+#professional-challenges h2 {
+font-size: 1.3rem;
+text-transform: uppercase;
+letter-spacing: 2px;
+margin-bottom: 40px;
+max-width: 500px;
+margin-left: auto;
+margin-right: auto;
+line-height: 1.4;
+color: #33a8db;
+}
+
+#professional-challenges img {
+width: 100%;
+max-width: 500px;
+margin-bottom: 30px;
+border-radius: 8px;
+}
+
+#professional-challenges > p {
+font-size: 0.85rem;
+color: #aaaaaa;
+max-width: 600px;
+margin: 0 auto;
+line-height: 1.8;
+}
+
+footer {
+background-color: #0a0a0a;
+padding: 30px 20px;
+text-align: center;
+border-top: solid #1e3a5f;
+}
+
+.dio-logo {
+width: 160px;
+margin-bottom: 12px;
+}
+footer p {
+font-size: 0.82rem;
+color: #888888;
+}
+footer a {
+color: #33a8db;
+text-decoration: none;
+margin-left: 4px;
+}
+footer a:hover {
+text-decoration: underline;
+}
